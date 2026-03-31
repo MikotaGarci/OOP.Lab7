@@ -1,0 +1,10 @@
+C:\Users\user\source\repos\Lab07\Lab07\bin\Debug\Lab07.exe.config
+C:\Users\user\source\repos\Lab07\Lab07\bin\Debug\Lab07.exe
+C:\Users\user\source\repos\Lab07\Lab07\bin\Debug\Lab07.pdb
+C:\Users\user\source\repos\Lab07\Lab07\obj\Debug\Lab07.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\Lab07\Lab07\obj\Debug\Lab07.Form1.resources
+C:\Users\user\source\repos\Lab07\Lab07\obj\Debug\Lab07.Properties.Resources.resources
+C:\Users\user\source\repos\Lab07\Lab07\obj\Debug\Lab07.csproj.GenerateResource.cache
+C:\Users\user\source\repos\Lab07\Lab07\obj\Debug\Lab07.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\Lab07\Lab07\obj\Debug\Lab07.exe
+C:\Users\user\source\repos\Lab07\Lab07\obj\Debug\Lab07.pdb
